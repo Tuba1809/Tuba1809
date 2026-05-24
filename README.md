@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Tuba Gulfen Qureshi
 
-<!--
-**Tuba1809/Tuba1809** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+-  Second Year AI/ML Student
+-  Learning MERN Stack & Machine Learning
+-  Currently learning JavaScript, React and AI/ML
+-  Solving DSA problems regularly
+-  Open Source Contributor
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Java
+- C++
+- HTML
+- CSS
+- JavaScript
+- SQL
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Goals
+- Build AI/ML projects
+- Learn MERN Stack
+- Get Internship
+- Contribute to Open Source
+
+## Connect With Me
+- LinkedIn:
+  https://www.linkedin.com/in/tuba-gulfen-qureshi-9663a1341
